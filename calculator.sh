@@ -1,2 +1,1 @@
-echo $((5 + 3))
-# Calculator
+echo $((5 - 3))
